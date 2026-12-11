@@ -1,0 +1,6 @@
+{
+  "name": "BHARAT WEATHER",
+  "description": "Live real-time Indian weather, monsoon tracker, heatwave monitor, CPCB NAQI air quality, and IMD-threshold advisories in IST.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

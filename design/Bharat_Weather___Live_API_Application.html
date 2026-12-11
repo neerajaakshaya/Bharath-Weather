@@ -1,0 +1,1069 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BHARAT WEATHER — Live Real-Time Indian Weather Application</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="29f9ea93624a692b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'saffron': '#F97316',
+        'on-saffron': '#333333',
+        'saffron-soft': '#FFEDE6',
+        'on-saffron-soft': '#783200',
+        'sky-bright': '#38BDF8',
+        'sky-pale': '#E0F2FE',
+        'aqi-good': '#006C49',
+        'on-aqi-good': '#FFFFFF',
+        'aqi-good-container': '#BEFFDB',
+        'on-aqi-good-container': '#002113',
+        'aqi-moderate': '#855300',
+        'on-aqi-moderate': '#FFFFFF',
+        'aqi-moderate-container': '#FFDDB8',
+        'on-aqi-moderate-container': '#2A1700',
+        'light-primary': '#0B2545',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#193151',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE5FF',
+        'light-on-secondary-container': '#001D31',
+        'light-tertiary': '#C45600',
+        'light-on-tertiary': '#060606',
+        'light-tertiary-container': '#FFDBCA',
+        'light-on-tertiary-container': '#341100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F4F8FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8FAFF',
+        'light-surface-dim': '#DCE9FF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#71737B',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#0B2545',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#93CCFF',
+        'light-shadow': '#0B2545',
+        'light-scrim': '#000000',
+        'dark-primary': '#B1C7F0',
+        'dark-on-primary': '#193151',
+        'dark-primary-container': '#0B2545',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#93CCFF',
+        'dark-on-secondary': '#003351',
+        'dark-secondary-container': '#004B73',
+        'dark-on-secondary-container': '#CCE5FF',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#552100',
+        'dark-tertiary-container': '#421800',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#495F82',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'weather-ambient': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'weather-ambient': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'weather-ambient': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .hourly-scroll::-webkit-scrollbar { height: 8px; }
+    .hourly-scroll::-webkit-scrollbar-track { background: #EFF4FF; border-radius: 9999px; }
+    .hourly-scroll::-webkit-scrollbar-thumb { background: #93CCFF; border-radius: 9999px; }
+    .hourly-scroll::-webkit-scrollbar-thumb:hover { background: #006398; }
+    .dark .hourly-scroll::-webkit-scrollbar-track { background: #0B1C30; }
+    .dark .hourly-scroll::-webkit-scrollbar-thumb { background: #3198DC; }
+
+    @keyframes driftSlow {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(24px, -14px, 0) scale(1.05); }
+    }
+    @keyframes floatSun {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.75; }
+      50% { transform: translate3d(-16px, 12px, 0) scale(1.08); opacity: 0.95; }
+    }
+    @keyframes rainStreak {
+      0% { transform: translateY(-20px); opacity: 0; }
+      30% { opacity: 0.35; }
+      100% { transform: translateY(120px); opacity: 0; }
+    }
+    .weather-anim-drift { animation: driftSlow 9s ease-in-out infinite; }
+    .weather-anim-sun { animation: floatSun 7s ease-in-out infinite; }
+    .weather-anim-rain { animation: rainStreak 1.8s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .weather-anim-drift, .weather-anim-sun, .weather-anim-rain, .animate-pulse, .animate-spin {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-sky-pale via-light-background to-light-surface dark:from-dark-background dark:via-dark-surface dark:to-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container transition-colors duration-surface-enter">
+
+  <!-- Skip to Content Link for Keyboard Accessibility -->
+  <a href="#live-home" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-lg focus:py-sm focus:rounded-full focus:bg-light-primary focus:text-light-on-primary focus:font-body focus:text-label-lg focus:shadow-lg">
+    Skip to weather dashboard
+  </a>
+
+  <!-- Dynamic Animated Weather Backdrop -->
+  <div id="weather-bg-layer" class="fixed inset-0 pointer-events-none overflow-hidden -z-10" aria-hidden="true">
+    <div id="bg-orb-primary" class="weather-anim-sun absolute -top-32 -right-24 w-96 h-96 rounded-full bg-sky-bright/25 dark:bg-dark-secondary/15 blur-3xl"></div>
+    <div id="bg-orb-secondary" class="weather-anim-drift absolute top-64 -left-32 w-80 h-80 rounded-full bg-saffron/15 dark:bg-saffron/10 blur-3xl"></div>
+    <div id="bg-rain-overlay" hidden class="absolute inset-0 opacity-40">
+      <div class="weather-anim-rain absolute top-12 left-[15%] w-0.5 h-16 bg-light-secondary/40 dark:bg-dark-secondary/40 rounded-full"></div>
+      <div class="weather-anim-rain absolute top-24 left-[42%] w-0.5 h-20 bg-light-secondary/35 dark:bg-dark-secondary/35 rounded-full" style="animation-delay: 0.4s;"></div>
+      <div class="weather-anim-rain absolute top-8 left-[68%] w-0.5 h-14 bg-light-secondary/40 dark:bg-dark-secondary/40 rounded-full" style="animation-delay: 0.9s;"></div>
+      <div class="weather-anim-rain absolute top-32 left-[86%] w-0.5 h-18 bg-light-secondary/35 dark:bg-dark-secondary/35 rounded-full" style="animation-delay: 1.3s;"></div>
+    </div>
+  </div>
+
+  <!-- Live Toast Notification Region -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true" class="fixed bottom-6 right-6 z-50 flex flex-col gap-sm max-w-sm pointer-events-none"></div>
+
+  <!-- Top Navigation Bar (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-low/85 backdrop-blur-md border-b border-light-outline-variant/30 dark:border-dark-outline-variant/30 shadow-[0_4px_20px_-6px_rgba(11,37,69,0.06)]">
+    <div class="max-w-[1360px] mx-auto px-lg sm:px-xl py-md flex items-center justify-between gap-lg">
+      <!-- BHARAT WEATHER Logo -->
+      <a href="#live-home" class="flex items-center gap-md shrink-0 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary rounded-sm">
+        <div class="w-10 h-10 rounded-md bg-gradient-to-br from-light-primary to-light-secondary flex items-center justify-center shadow-sm relative overflow-hidden">
+          <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="19" cy="12" r="5" fill="#F97316"></circle>
+            <path d="M8 22.5C8 19.4624 10.4624 17 13.5 17C14.111 17 14.699 17.0994 15.249 17.283C16.121 15.344 18.068 14 20.333 14C23.463 14 26 16.537 26 19.667C26 22.612 23.688 25 20.778 25H13.5C10.4624 25 8 23.8807 8 22.5Z" fill="#FFFFFF" fill-opacity="0.95"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tracking-tight leading-none" data-design-text-token="headline-sm">BHARAT WEATHER</span>
+          <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary mt-xs leading-none" data-design-text-token="mono-sm">LIVE API · OPEN-METEO INDIA</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-xs">
+        <a href="#live-home" class="px-md py-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-body text-label-md transition-colors duration-state-change">Home</a>
+        <a href="#current-weather" class="px-md py-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md transition-colors duration-state-change">Current Weather</a>
+        <a href="#hourly-forecast" class="px-md py-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md transition-colors duration-state-change">Hourly Forecast</a>
+        <a href="#daily-forecast" class="px-md py-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md transition-colors duration-state-change">7-Day Forecast</a>
+        <a href="#monsoon-tracker" class="px-md py-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md transition-colors duration-state-change">Monsoon Updates</a>
+        <a href="#air-quality" class="px-md py-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md transition-colors duration-state-change">Air Quality</a>
+        <a href="#about" class="px-md py-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md transition-colors duration-state-change">About</a>
+      </nav>
+
+      <!-- Right Utility, Theme Toggle & Mobile Menu Trigger -->
+      <div class="flex items-center gap-sm shrink-0">
+        <div class="hidden sm:flex items-center gap-xs px-md py-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+          <span id="live-status-dot" class="w-2 h-2 rounded-full bg-aqi-good" aria-hidden="true"></span>
+          <span id="live-status-text" class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">LIVE · IST</span>
+        </div>
+        <button id="theme-toggle-btn" type="button" aria-label="Toggle dark and light theme" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary border border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+          <span id="theme-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+        </button>
+        <button id="mobile-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary border border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" hidden class="xl:hidden border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md px-lg py-md">
+      <nav aria-label="Mobile Navigation" class="grid grid-cols-2 sm:grid-cols-4 gap-xs">
+        <a href="#live-home" class="px-md py-sm rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-body text-label-md">Home</a>
+        <a href="#current-weather" class="px-md py-sm rounded-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md">Current Weather</a>
+        <a href="#hourly-forecast" class="px-md py-sm rounded-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md">Hourly Forecast</a>
+        <a href="#daily-forecast" class="px-md py-sm rounded-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md">7-Day Forecast</a>
+        <a href="#monsoon-tracker" class="px-md py-sm rounded-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md">Monsoon Updates</a>
+        <a href="#air-quality" class="px-md py-sm rounded-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md">Air Quality</a>
+        <a href="#about" class="px-md py-sm rounded-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-body text-label-md">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="live-home" class="max-w-[1360px] mx-auto px-lg sm:px-xl py-xl sm:py-2xl flex flex-col gap-2xl">
+
+    <!-- Search, Geolocation, Shortcuts & Loading/Error States -->
+    <section aria-label="Live City Search and Location Controls" class="flex flex-col gap-lg">
+      <!-- Live Geocoding Search Bar -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-md">
+        <div class="relative flex-1 lg:max-w-2xl">
+          <form id="city-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-sm w-full rounded-full bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md border border-light-outline-variant/50 dark:border-dark-outline-variant/50 px-lg py-sm shadow-[0_10px_28px_-6px_rgba(11,37,69,0.10)] focus-within:border-light-secondary dark:focus-within:border-dark-secondary focus-within:ring-2 focus-within:ring-sky-bright/30">
+            <span class="material-symbols-outlined text-headline-sm text-light-secondary dark:text-dark-secondary shrink-0" aria-hidden="true">search</span>
+            <input id="city-search-input" type="search" autocomplete="off" aria-label="Search Indian cities" placeholder="Search Indian cities..." class="w-full border-0 bg-transparent p-xs font-body text-body-lg text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Fetch live city weather" class="inline-flex items-center justify-center gap-xs px-lg py-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-body text-label-md hover:bg-light-primary-container dark:hover:bg-dark-secondary transition-colors duration-state-change shrink-0">
+              <span data-design-text-token="label-md">Forecast</span>
+            </button>
+          </form>
+
+          <!-- Live Geocoding Autocomplete Dropdown -->
+          <ul id="search-suggestions" hidden role="listbox" aria-label="Indian city search results" class="absolute left-0 right-0 mt-sm rounded-md bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md border border-light-outline-variant/50 dark:border-dark-outline-variant/50 shadow-[0_16px_36px_-8px_rgba(11,37,69,0.16)] p-sm z-30 flex flex-col gap-xs max-h-80 overflow-y-auto"></ul>
+        </div>
+
+        <!-- Geolocation + Refresh Buttons -->
+        <div class="flex flex-wrap items-center gap-sm">
+          <button id="geo-btn" type="button" class="inline-flex items-center gap-sm px-xl py-md rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-body text-label-lg shadow-sm hover:bg-light-primary dark:hover:bg-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+            <span>Use My Location</span>
+          </button>
+          <button id="refresh-btn" type="button" aria-label="Refresh live weather data" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-primary dark:text-dark-primary font-body text-label-lg shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+            <span>Refresh</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Popular Indian City Shortcuts (Coordinates only — zero hardcoded weather data) -->
+      <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Popular Indian cities">
+        <span class="font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant mr-xs">Popular Cities:</span>
+        <button type="button" data-name="Hyderabad" data-state="Telangana" data-lat="17.385" data-lon="78.4867" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border border-light-primary dark:border-dark-primary font-body text-label-md shadow-sm transition-colors duration-state-change" aria-pressed="true">Hyderabad</button>
+        <button type="button" data-name="Mumbai" data-state="Maharashtra" data-lat="19.076" data-lon="72.8777" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Mumbai</button>
+        <button type="button" data-name="Delhi" data-state="NCT Delhi" data-lat="28.6139" data-lon="77.209" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Delhi</button>
+        <button type="button" data-name="Bengaluru" data-state="Karnataka" data-lat="12.9716" data-lon="77.5946" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Bengaluru</button>
+        <button type="button" data-name="Chennai" data-state="Tamil Nadu" data-lat="13.0827" data-lon="80.2707" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Chennai</button>
+        <button type="button" data-name="Kolkata" data-state="West Bengal" data-lat="22.5726" data-lon="88.3639" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Kolkata</button>
+        <button type="button" data-name="Pune" data-state="Maharashtra" data-lat="18.5204" data-lon="73.8567" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Pune</button>
+        <button type="button" data-name="Jaipur" data-state="Rajasthan" data-lat="26.9124" data-lon="75.7873" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Jaipur</button>
+        <button type="button" data-name="Visakhapatnam" data-state="Andhra Pradesh" data-lat="17.6868" data-lon="83.2185" class="city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change" aria-pressed="false">Visakhapatnam</button>
+      </div>
+
+      <!-- Loading State Banner & Skeleton Strip -->
+      <div id="loading-banner" hidden role="status" aria-live="polite" class="flex flex-col gap-md">
+        <div class="rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container px-lg py-md flex items-center gap-md">
+          <span class="material-symbols-outlined animate-spin" aria-hidden="true">progress_activity</span>
+          <span id="loading-text" class="font-body text-body-md">Fetching live weather &amp; air quality data in IST...</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-md" aria-hidden="true">
+          <div class="h-16 rounded-md bg-light-surface-container-high/70 dark:bg-dark-surface-container-high/70 animate-pulse"></div>
+          <div class="h-16 rounded-md bg-light-surface-container-high/70 dark:bg-dark-surface-container-high/70 animate-pulse"></div>
+          <div class="h-16 rounded-md bg-light-surface-container-high/70 dark:bg-dark-surface-container-high/70 animate-pulse"></div>
+          <div class="h-16 rounded-md bg-light-surface-container-high/70 dark:bg-dark-surface-container-high/70 animate-pulse"></div>
+        </div>
+      </div>
+
+      <!-- Error State Banner -->
+      <div id="error-banner" hidden role="alert" class="rounded-md bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container px-lg py-md flex flex-wrap items-center justify-between gap-md">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">error</span>
+          <span id="error-text" class="font-body text-body-md">Unable to reach weather API.</span>
+        </div>
+        <button id="error-retry-btn" type="button" class="px-md py-xs rounded-full bg-light-error dark:bg-dark-error text-light-on-error dark:text-dark-on-error font-body text-label-md">Retry</button>
+      </div>
+    </section>
+
+    <!-- Current Weather Hero + Telemetry -->
+    <section id="current-weather" aria-label="Live Current Weather" class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-stretch">
+      <article class="lg:col-span-7 rounded-xl bg-gradient-to-br from-light-primary via-light-primary-container to-light-secondary text-light-on-primary p-xl sm:p-2xl shadow-[0_20px_48px_-12px_rgba(11,37,69,0.28)] flex flex-col justify-between gap-xl">
+        <div class="flex flex-wrap items-start justify-between gap-md">
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-title-md text-saffron" aria-hidden="true">location_on</span>
+              <h1 id="live-city" class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-primary">Hyderabad, Telangana</h1>
+            </div>
+            <p id="live-obs-time" class="font-mono text-mono-sm text-light-on-primary tabular-nums">Awaiting live IST telemetry...</p>
+          </div>
+          <span id="live-aqi-pill" class="px-md py-xs rounded-full bg-light-primary/50 border border-light-surface-bright/25 text-light-on-primary font-body text-label-sm">AQI --</span>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-xl py-sm">
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center gap-md">
+              <span id="live-temp" class="font-headline text-display-xl-mobile sm:text-display-xl text-light-on-primary tabular-nums">--°C</span>
+              <span id="live-feels" class="font-body text-body-lg text-light-on-primary tabular-nums">Feels like --°C</span>
+            </div>
+            <p id="live-cond" class="font-headline text-headline-md text-light-on-primary">Loading condition...</p>
+            <p id="live-minmax" class="font-mono text-mono-md text-light-on-primary tabular-nums">Min --°C · Max --°C</p>
+          </div>
+          <span id="live-icon" class="material-symbols-outlined text-display-xl text-saffron" aria-hidden="true">partly_cloudy_day</span>
+        </div>
+
+        <div class="rounded-md bg-light-primary/50 backdrop-blur-md border border-light-surface-bright/20 px-lg py-md flex flex-wrap items-center justify-between gap-md">
+          <span id="live-rain-now" class="font-mono text-mono-sm text-light-on-primary tabular-nums">Rainfall: -- mm</span>
+          <span id="live-sun-ist" class="font-mono text-mono-sm text-light-on-primary tabular-nums">Sunrise -- IST · Sunset -- IST</span>
+        </div>
+      </article>
+
+      <!-- Right 2x2 Telemetry -->
+      <div class="lg:col-span-5 grid grid-cols-2 gap-lg items-stretch">
+        <article class="rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 class="font-headline text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Humidity</h2>
+            <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary" aria-hidden="true">humidity_percentage</span>
+          </header>
+          <p id="live-humidity" class="font-headline text-headline-lg text-light-primary dark:text-dark-primary tabular-nums">--%</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 class="font-headline text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Wind</h2>
+            <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary" aria-hidden="true">air</span>
+          </header>
+          <div>
+            <p id="live-wind" class="font-headline text-headline-lg text-light-primary dark:text-dark-primary tabular-nums">-- km/h</p>
+            <p id="live-wind-dir" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">--°</p>
+          </div>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 class="font-headline text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Pressure</h2>
+            <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary" aria-hidden="true">speed</span>
+          </header>
+          <p id="live-pressure" class="font-headline text-headline-lg text-light-primary dark:text-dark-primary tabular-nums">-- hPa</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 class="font-headline text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Visibility</h2>
+            <span class="material-symbols-outlined text-saffron" aria-hidden="true">visibility</span>
+          </header>
+          <p id="live-visibility" class="font-headline text-headline-lg text-light-primary dark:text-dark-primary tabular-nums">-- km</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Monsoon Tracker + Heatwave Monitor (India-Specific Intelligence) -->
+    <section aria-label="Monsoon and Heatwave Monitors" class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-stretch">
+      <!-- MONSOON TRACKER -->
+      <article id="monsoon-tracker" class="lg:col-span-6 rounded-xl bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl sm:p-2xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-lg">
+        <div class="flex flex-wrap items-start justify-between gap-md">
+          <div class="flex items-center gap-sm">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary dark:text-dark-secondary" aria-hidden="true">water_drop</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Monsoon Tracker</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Rainfall probability &amp; precipitation outlook</p>
+            </div>
+          </div>
+          <span id="monsoon-status-badge" class="px-md py-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-body text-label-sm">Evaluating...</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-md">
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">24h Peak Rain Prob</span>
+            <span id="monsoon-prob-24h" class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tabular-nums">--%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">24h Expected Rain</span>
+            <span id="monsoon-mm-24h" class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tabular-nums">-- mm</span>
+          </div>
+          <div class="col-span-2 sm:col-span-1 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">7-Day Total Rain</span>
+            <span id="monsoon-mm-7d" class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tabular-nums">-- mm</span>
+          </div>
+        </div>
+
+        <div id="monsoon-heavy-banner" class="rounded-md bg-light-secondary-container/70 dark:bg-dark-secondary-container/60 text-light-on-secondary-container dark:text-dark-on-secondary-container px-lg py-md flex items-center gap-sm">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">umbrella</span>
+          <p id="monsoon-advisory-text" class="font-body text-body-md">Evaluating 24-hour and 7-day monsoon precipitation thresholds...</p>
+        </div>
+      </article>
+
+      <!-- HEATWAVE MONITOR -->
+      <article id="heatwave-monitor" class="lg:col-span-6 rounded-xl bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl sm:p-2xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-lg">
+        <div class="flex flex-wrap items-start justify-between gap-md">
+          <div class="flex items-center gap-sm">
+            <span class="material-symbols-outlined text-headline-md text-saffron" aria-hidden="true">thermostat</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Heatwave Monitor</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">High-temperature &amp; feels-like thermal watch</p>
+            </div>
+          </div>
+          <span id="heatwave-status-badge" class="px-md py-xs rounded-full bg-aqi-good-container text-on-aqi-good-container font-body text-label-sm">Normal</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-md">
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">Feels-Like Temp</span>
+            <span id="heat-feels-like" class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tabular-nums">--°C</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">Today Max Temp</span>
+            <span id="heat-today-max" class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tabular-nums">--°C</span>
+          </div>
+          <div class="col-span-2 sm:col-span-1 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">7-Day Peak High</span>
+            <span id="heat-week-max" class="font-headline text-headline-sm text-light-primary dark:text-dark-primary tabular-nums">--°C</span>
+          </div>
+        </div>
+
+        <div id="heatwave-alert-banner" class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface px-lg py-md flex items-center gap-sm">
+          <span class="material-symbols-outlined text-title-md text-saffron shrink-0" aria-hidden="true">wb_sunny</span>
+          <p id="heatwave-advisory-text" class="font-body text-body-md">Monitoring IMD thermal comfort and heatwave thresholds (≥40°C).</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Live Weather Alerts & Official Advisories -->
+    <section id="alerts-section" aria-label="Weather Alerts and Advisories" class="rounded-xl bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col gap-md">
+      <div class="flex flex-wrap items-center justify-between gap-md">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-saffron" aria-hidden="true">warning</span>
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Weather Alerts &amp; Official Advisories</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Evaluated against IMD / NDMA SACHET &amp; CPCB severity thresholds in IST</p>
+          </div>
+        </div>
+        <span id="alert-level-badge" class="px-md py-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-body text-label-sm">Evaluating...</span>
+      </div>
+      <div id="alerts-container" class="grid grid-cols-1 md:grid-cols-2 gap-md">
+        <!-- Populated dynamically from live API thresholds -->
+      </div>
+    </section>
+
+    <!-- 24-Hour Live Hourly Forecast -->
+    <section id="hourly-forecast" aria-label="Live 24-Hour Hourly Forecast" class="rounded-xl bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl sm:p-2xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col gap-lg">
+      <div>
+        <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Live 24-Hour Forecast (IST)</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Hourly temperature (°C), rain probability (%), and rainfall (mm) from Open-Meteo</p>
+      </div>
+      <div id="live-hourly-track" class="hourly-scroll flex gap-md overflow-x-auto pb-md snap-x snap-mandatory">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- 7-Day Daily Forecast + Live Air Quality (CPCB) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-stretch">
+      <!-- 7-Day Daily Forecast -->
+      <article id="daily-forecast" class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl sm:p-2xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col gap-lg">
+        <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Live 7-Day Daily Forecast</h2>
+        <div id="live-daily-list" class="flex flex-col divide-y divide-light-outline-variant/30 dark:divide-dark-outline-variant/30">
+          <!-- Populated dynamically -->
+        </div>
+      </article>
+
+      <!-- Live Air Quality (CPCB) -->
+      <article id="air-quality" class="lg:col-span-5 rounded-xl bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-md border border-light-surface-bright dark:border-dark-outline-variant/40 p-xl sm:p-2xl shadow-[0_12px_32px_-8px_rgba(11,37,69,0.08)] flex flex-col justify-between gap-lg">
+        <div class="flex items-start justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Air Quality Monitor (CPCB)</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Real-time Open-Meteo Air Quality API</p>
+          </div>
+          <span id="live-aqi-cat" class="px-md py-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-body text-label-md">--</span>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-lg flex items-center justify-between gap-md">
+          <span id="live-aqi-num" class="font-headline text-display-lg text-light-primary dark:text-dark-primary tabular-nums">--</span>
+          <p id="live-aqi-note" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface max-w-xs text-pretty">Fetching particulate telemetry...</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-md">
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">PM2.5</span>
+            <span id="live-pm25" class="font-headline text-title-md text-light-primary dark:text-dark-primary tabular-nums">-- µg/m³</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">PM10</span>
+            <span id="live-pm10" class="font-headline text-title-md text-light-primary dark:text-dark-primary tabular-nums">-- µg/m³</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">NO₂</span>
+            <span id="live-no2" class="font-headline text-title-md text-light-primary dark:text-dark-primary tabular-nums">-- µg/m³</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-md">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">O₃</span>
+            <span id="live-o3" class="font-headline text-title-md text-light-primary dark:text-dark-primary tabular-nums">-- µg/m³</span>
+          </div>
+        </div>
+
+        <!-- CPCB Health Guidance Scale -->
+        <div class="rounded-md border border-light-outline-variant/40 dark:border-dark-outline-variant/40 p-md flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">CPCB NAQI Health Guidance</span>
+          <div class="flex flex-wrap gap-xs">
+            <span class="px-sm py-xs rounded-sm bg-aqi-good-container text-on-aqi-good-container font-mono text-mono-sm">0–50 Good</span>
+            <span class="px-sm py-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm">51–100 Satisfactory</span>
+            <span class="px-sm py-xs rounded-sm bg-aqi-moderate-container text-on-aqi-moderate-container font-mono text-mono-sm">101–200 Moderate</span>
+            <span class="px-sm py-xs rounded-sm bg-saffron-soft text-on-saffron-soft font-mono text-mono-sm">201–300 Poor</span>
+            <span class="px-sm py-xs rounded-sm bg-light-tertiary-container text-light-on-tertiary-container font-mono text-mono-sm">301–400 Very Poor</span>
+            <span class="px-sm py-xs rounded-sm bg-light-error-container text-light-on-error-container font-mono text-mono-sm">401+ Severe</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- About / Footer (Shell Parity) -->
+  <footer id="about" class="mt-2xl border-t border-light-outline-variant/40 dark:border-dark-outline-variant/40 bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container">
+    <div class="max-w-[1360px] mx-auto px-lg sm:px-xl py-2xl grid grid-cols-1 md:grid-cols-12 gap-xl items-start">
+      <div class="md:col-span-6 flex flex-col gap-md">
+        <div class="flex items-center gap-sm">
+          <span class="w-3 h-3 rounded-full bg-saffron" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-light-on-primary">BHARAT WEATHER</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-primary-container max-w-prose text-pretty">
+          Bharat Weather is a real-time Indian weather forecasting application powered by Open-Meteo Forecast, Air Quality, and Geocoding APIs—using Indian measurement conventions (°C, km/h, mm, hPa, IST) with CPCB NAQI and IMD/NDMA SACHET threshold monitoring.
+        </p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-sm">
+        <h3 class="font-headline text-title-md text-light-on-primary">Forecast Modules</h3>
+        <a href="#current-weather" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">Current Weather</a>
+        <a href="#hourly-forecast" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">Hourly Forecast</a>
+        <a href="#daily-forecast" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">7-Day Forecast</a>
+        <a href="#monsoon-tracker" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">Monsoon Tracker</a>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-sm">
+        <h3 class="font-headline text-title-md text-light-on-primary">India Advisories</h3>
+        <a href="#heatwave-monitor" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">Heatwave Monitor</a>
+        <a href="#alerts-section" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">Weather Alerts</a>
+        <a href="#air-quality" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors">Air Quality (CPCB)</a>
+        <span class="font-mono text-mono-sm text-light-on-primary-container pt-sm">© 2026 Bharat Weather · IST</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let currentTarget = { name: "Hyderabad", state: "Telangana", lat: 17.385, lon: 78.4867 };
+
+      // Theme Toggle (with sandboxed localStorage guard)
+      const themeBtn = document.getElementById("theme-toggle-btn");
+      const themeIcon = document.getElementById("theme-toggle-icon");
+      function applyTheme(isDark, announce) {
+        document.documentElement.classList.toggle("dark", isDark);
+        themeBtn.setAttribute("aria-pressed", String(isDark));
+        themeIcon.textContent = isDark ? "light_mode" : "dark_mode";
+        try { localStorage.setItem("bharat_weather_theme", isDark ? "dark" : "light"); } catch (e) {}
+        if (announce) showToast(`Switched to ${isDark ? "Dark" : "Light"} theme`);
+      }
+      let savedDark = false;
+      try { savedDark = localStorage.getItem("bharat_weather_theme") === "dark"; } catch (e) {}
+      applyTheme(savedDark, false);
+      themeBtn.addEventListener("click", () => applyTheme(!document.documentElement.classList.contains("dark"), true));
+
+      // Toast Notification Helper
+      function showToast(message, isError = false) {
+        const container = document.getElementById("toast-container");
+        if (!container) return;
+        const toast = document.createElement("div");
+        toast.className = `pointer-events-auto rounded-md px-lg py-md shadow-lg border backdrop-blur-md flex items-center gap-sm font-body text-body-md transition-opacity duration-state-change ${
+          isError
+            ? "bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container border-light-error/30"
+            : "bg-light-primary dark:bg-dark-surface-container-highest text-light-on-primary dark:text-dark-on-surface border-light-surface-bright/20"
+        }`;
+        toast.innerHTML = `<span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">${isError ? "error" : "notifications_active"}</span><span>${message}</span>`;
+        container.appendChild(toast);
+        setTimeout(() => {
+          toast.style.opacity = "0";
+          setTimeout(() => toast.remove(), 220);
+        }, 3200);
+      }
+
+      // Dynamic Weather Backdrop Animator
+      function updateWeatherBackdrop(code) {
+        const rainLayer = document.getElementById("bg-rain-overlay");
+        const orb1 = document.getElementById("bg-orb-primary");
+        const isRain = (code >= 51 && code <= 67) || (code >= 80 && code <= 99);
+        if (rainLayer) rainLayer.hidden = !isRain;
+        if (orb1) {
+          orb1.className = isRain
+            ? "weather-anim-drift absolute -top-32 -right-24 w-96 h-96 rounded-full bg-light-secondary/30 dark:bg-dark-secondary/20 blur-3xl"
+            : "weather-anim-sun absolute -top-32 -right-24 w-96 h-96 rounded-full bg-sky-bright/25 dark:bg-dark-secondary/15 blur-3xl";
+        }
+      }
+
+      function wmoToInfo(code) {
+        if (code === 0) return { label: "Clear Sky", icon: "sunny" };
+        if (code <= 2) return { label: "Partly Cloudy", icon: "partly_cloudy_day" };
+        if (code === 3) return { label: "Overcast", icon: "cloud" };
+        if (code === 45 || code === 48) return { label: "Mist / Fog", icon: "foggy" };
+        if (code >= 51 && code <= 57) return { label: "Drizzle", icon: "rainy" };
+        if (code >= 61 && code <= 67) return { label: "Rain", icon: "rainy" };
+        if (code >= 80 && code <= 82) return { label: "Rain Showers", icon: "rainy" };
+        if (code >= 95) return { label: "Thunderstorm", icon: "thunderstorm" };
+        return { label: "Cloudy", icon: "cloud" };
+      }
+
+      function calcSubIndex(val, bps) {
+        if (val == null || Number.isNaN(val)) return 0;
+        for (const [cLow, cHigh, iLow, iHigh] of bps) {
+          if (val <= cHigh) return Math.round(((iHigh - iLow) / (cHigh - cLow)) * (val - cLow) + iLow);
+        }
+        return 500;
+      }
+
+      function computeCPCB(pm25, pm10) {
+        const bp25 = [[0, 30, 0, 50], [30, 60, 51, 100], [60, 90, 101, 200], [90, 120, 201, 300], [120, 250, 301, 400], [250, 500, 401, 500]];
+        const bp10 = [[0, 50, 0, 50], [50, 100, 51, 100], [100, 250, 101, 200], [250, 350, 201, 300], [350, 430, 301, 400], [430, 800, 401, 500]];
+        const aqi = Math.max(calcSubIndex(pm25, bp25), calcSubIndex(pm10, bp10));
+        if (aqi <= 50) return { aqi, label: "Good", pill: "bg-aqi-good-container text-on-aqi-good-container", note: "Minimal impact; clean ambient air. Ideal for outdoor activity." };
+        if (aqi <= 100) return { aqi, label: "Satisfactory", pill: "bg-light-secondary-container text-light-on-secondary-container", note: "Minor breathing discomfort to sensitive people." };
+        if (aqi <= 200) return { aqi, label: "Moderate", pill: "bg-aqi-moderate-container text-on-aqi-moderate-container", note: "Breathing discomfort to people with lung, asthma, or heart conditions." };
+        if (aqi <= 300) return { aqi, label: "Poor", pill: "bg-saffron-soft text-on-saffron-soft", note: "Breathing discomfort on prolonged outdoor exposure; limit exertion." };
+        if (aqi <= 400) return { aqi, label: "Very Poor", pill: "bg-light-tertiary-container text-light-on-tertiary-container", note: "Respiratory illness risk on prolonged exposure; wear N95 outdoors." };
+        return { aqi, label: "Severe", pill: "bg-light-error-container text-light-on-error-container", note: "Affects healthy people; avoid outdoor exertion and keep windows shut." };
+      }
+
+      function setLoading(isLoading, msg) {
+        const banner = document.getElementById("loading-banner");
+        banner.hidden = !isLoading;
+        if (msg) document.getElementById("loading-text").textContent = msg;
+      }
+
+      function showError(msg) {
+        const err = document.getElementById("error-banner");
+        document.getElementById("error-text").textContent = msg;
+        err.hidden = false;
+        showToast(msg, true);
+      }
+
+      function hideError() {
+        document.getElementById("error-banner").hidden = true;
+      }
+
+      function safeNum(val, digits = 1, unit = "") {
+        return val === null || val === undefined || Number.isNaN(Number(val)) ? "N/A" : `${Number(val).toFixed(digits)}${unit}`;
+      }
+
+      async function loadWeatherForTarget(target, notify = false) {
+        currentTarget = target;
+        hideError();
+        setLoading(true, `Fetching live weather & air quality for ${target.name} (IST)...`);
+
+        const wUrl = `https://api.open-meteo.com/v1/forecast?latitude=${target.lat}&longitude=${target.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,weather_code,surface_pressure,wind_speed_10m,wind_direction_10m,visibility&hourly=temperature_2m,precipitation_probability,precipitation,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&forecast_hours=24&timezone=Asia%2FKolkata&wind_speed_unit=kmh&precipitation_unit=mm&temperature_unit=celsius`;
+        const aUrl = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${target.lat}&longitude=${target.lon}&current=pm10,pm2_5,nitrogen_dioxide,ozone&timezone=Asia%2FKolkata`;
+
+        try {
+          const [wRes, aRes] = await Promise.all([fetch(wUrl), fetch(aUrl)]);
+          if (!wRes.ok) throw new Error(`Weather API error (${wRes.status})`);
+          const wJson = await wRes.json();
+          const aJson = aRes.ok ? await aRes.json() : null;
+
+          renderLiveWeather(target, wJson, aJson);
+          if (notify) showToast(`Updated live IST forecast for ${target.name}`);
+        } catch (err) {
+          showError(`Could not fetch live weather for ${target.name}: ${err.message || "Network error"}.`);
+        } finally {
+          setLoading(false);
+        }
+      }
+
+      function renderLiveWeather(target, w, a) {
+        const cur = w.current || {};
+        const daily = w.daily || {};
+        const hourly = w.hourly || {};
+        const wInfo = wmoToInfo(cur.weather_code);
+        updateWeatherBackdrop(cur.weather_code);
+
+        document.getElementById("live-city").textContent = target.state ? `${target.name}, ${target.state}` : target.name;
+        const timeStr = cur.time ? cur.time.replace("T", " · ") + " IST" : "Live IST";
+        document.getElementById("live-obs-time").textContent = `${target.lat.toFixed(2)}°N, ${target.lon.toFixed(2)}°E · ${timeStr}`;
+
+        document.getElementById("live-temp").textContent = safeNum(cur.temperature_2m, 1, "°C");
+        document.getElementById("live-feels").textContent = `Feels like ${safeNum(cur.apparent_temperature, 1, "°C")}`;
+        document.getElementById("live-cond").textContent = wInfo.label;
+        document.getElementById("live-icon").textContent = wInfo.icon;
+
+        const min0 = daily.temperature_2m_min ? daily.temperature_2m_min[0] : null;
+        const max0 = daily.temperature_2m_max ? daily.temperature_2m_max[0] : null;
+        document.getElementById("live-minmax").textContent = `Min ${safeNum(min0, 1, "°C")} · Max ${safeNum(max0, 1, "°C")}`;
+        document.getElementById("live-rain-now").textContent = `Rainfall: ${safeNum(cur.precipitation, 1, " mm")}`;
+
+        const sr = daily.sunrise && daily.sunrise[0] ? daily.sunrise[0].split("T")[1] : "--:--";
+        const ss = daily.sunset && daily.sunset[0] ? daily.sunset[0].split("T")[1] : "--:--";
+        document.getElementById("live-sun-ist").textContent = `Sunrise ${sr} IST · Sunset ${ss} IST`;
+
+        document.getElementById("live-humidity").textContent = cur.relative_humidity_2m != null ? `${cur.relative_humidity_2m}%` : "N/A";
+        document.getElementById("live-wind").textContent = safeNum(cur.wind_speed_10m, 1, " km/h");
+        document.getElementById("live-wind-dir").textContent = cur.wind_direction_10m != null ? `Bearing ${cur.wind_direction_10m}°` : "N/A";
+        document.getElementById("live-pressure").textContent = safeNum(cur.surface_pressure, 1, " hPa");
+        document.getElementById("live-visibility").textContent = cur.visibility != null ? `${(cur.visibility / 1000).toFixed(1)} km` : "N/A";
+
+        // Monsoon Tracker Metrics
+        const hProbs = hourly.precipitation_probability || [];
+        const hRain = hourly.precipitation || [];
+        const dRain = daily.precipitation_sum || [];
+        const peakProb24 = hProbs.length ? Math.max(...hProbs.map(v => v || 0)) : 0;
+        const sumRain24 = hRain.reduce((acc, v) => acc + (v || 0), 0);
+        const sumRain7d = dRain.reduce((acc, v) => acc + (v || 0), 0);
+
+        document.getElementById("monsoon-prob-24h").textContent = `${peakProb24}%`;
+        document.getElementById("monsoon-mm-24h").textContent = `${sumRain24.toFixed(1)} mm`;
+        document.getElementById("monsoon-mm-7d").textContent = `${sumRain7d.toFixed(1)} mm`;
+
+        const mBadge = document.getElementById("monsoon-status-badge");
+        const mBanner = document.getElementById("monsoon-heavy-banner");
+        const mText = document.getElementById("monsoon-advisory-text");
+        if (sumRain24 >= 15 || peakProb24 >= 70) {
+          mBadge.textContent = "Heavy Rain Alert";
+          mBadge.className = "px-md py-xs rounded-full bg-light-error-container text-light-on-error-container font-body text-label-sm";
+          mBanner.className = "rounded-md bg-light-error-container text-light-on-error-container px-lg py-md flex items-center gap-sm";
+          mText.textContent = `Heavy rainfall potential (${sumRain24.toFixed(1)} mm expected in 24h, ${peakProb24}% peak probability). Monitor low-lying drainage.`;
+        } else if (sumRain24 >= 2 || peakProb24 >= 35) {
+          mBadge.textContent = "Active Showers";
+          mBadge.className = "px-md py-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm";
+          mBanner.className = "rounded-md bg-light-secondary-container/80 text-light-on-secondary-container px-lg py-md flex items-center gap-sm";
+          mText.textContent = `Moderate monsoon/shower activity forecast (${sumRain24.toFixed(1)} mm over 24h). Carry rain gear during peak hours.`;
+        } else {
+          mBadge.textContent = "Dry Outlook";
+          mBadge.className = "px-md py-xs rounded-full bg-aqi-good-container text-on-aqi-good-container font-body text-label-sm";
+          mBanner.className = "rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface px-lg py-md flex items-center gap-sm";
+          mText.textContent = `Minimal rainfall expected (${sumRain24.toFixed(1)} mm in next 24h). Clear or dry intervals dominate.`;
+        }
+
+        // Heatwave Monitor Metrics
+        const dMaxArr = daily.temperature_2m_max || [];
+        const weekPeak = dMaxArr.length ? Math.max(...dMaxArr.map(v => v ?? -99)) : null;
+        document.getElementById("heat-feels-like").textContent = safeNum(cur.apparent_temperature, 1, "°C");
+        document.getElementById("heat-today-max").textContent = safeNum(max0, 1, "°C");
+        document.getElementById("heat-week-max").textContent = weekPeak != null && weekPeak > -99 ? `${weekPeak.toFixed(1)}°C` : "N/A";
+
+        const hBadge = document.getElementById("heatwave-status-badge");
+        const hBanner = document.getElementById("heatwave-alert-banner");
+        const hText = document.getElementById("heatwave-advisory-text");
+        const hotVal = Math.max(cur.apparent_temperature ?? -99, max0 ?? -99);
+        if (hotVal >= 45) {
+          hBadge.textContent = "Severe Heatwave";
+          hBadge.className = "px-md py-xs rounded-full bg-light-error-container text-light-on-error-container font-body text-label-sm";
+          hBanner.className = "rounded-md bg-light-error-container text-light-on-error-container px-lg py-md flex items-center gap-sm";
+          hText.textContent = `Severe heat conditions (${hotVal.toFixed(1)}°C peak/feels-like). Avoid direct sun 12:00–16:00 IST and hydrate frequently.`;
+        } else if (hotVal >= 40) {
+          hBadge.textContent = "Heatwave Watch";
+          hBadge.className = "px-md py-xs rounded-full bg-saffron-soft text-on-saffron-soft font-body text-label-sm";
+          hBanner.className = "rounded-md bg-saffron-soft text-on-saffron-soft px-lg py-md flex items-center gap-sm";
+          hText.textContent = `Unusually hot conditions reaching ${hotVal.toFixed(1)}°C (IMD plains heatwave threshold ≥40°C). Limit afternoon exertion.`;
+        } else if (hotVal >= 35) {
+          hBadge.textContent = "Warm / Elevated";
+          hBadge.className = "px-md py-xs rounded-full bg-aqi-moderate-container text-on-aqi-moderate-container font-body text-label-sm";
+          hBanner.className = "rounded-md bg-aqi-moderate-container text-on-aqi-moderate-container px-lg py-md flex items-center gap-sm";
+          hText.textContent = `Warm daytime conditions (${hotVal.toFixed(1)}°C). Stay hydrated during peak afternoon hours.`;
+        } else {
+          hBadge.textContent = "Normal";
+          hBadge.className = "px-md py-xs rounded-full bg-aqi-good-container text-on-aqi-good-container font-body text-label-sm";
+          hBanner.className = "rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface px-lg py-md flex items-center gap-sm";
+          hText.textContent = `Thermal comfort is within normal range (${safeNum(cur.apparent_temperature, 1, "°C")} feels-like). No heatwave risk.`;
+        }
+
+        // Air Quality
+        const aCur = a && a.current ? a.current : null;
+        let cpcb = null;
+        if (aCur && (aCur.pm2_5 != null || aCur.pm10 != null)) {
+          cpcb = computeCPCB(aCur.pm2_5, aCur.pm10);
+          document.getElementById("live-aqi-num").textContent = cpcb.aqi;
+          document.getElementById("live-aqi-note").textContent = cpcb.note;
+          const catEl = document.getElementById("live-aqi-cat");
+          catEl.className = `px-md py-xs rounded-full ${cpcb.pill} font-body text-label-md`;
+          catEl.textContent = cpcb.label;
+
+          const pillEl = document.getElementById("live-aqi-pill");
+          pillEl.className = `px-md py-xs rounded-full ${cpcb.pill} font-body text-label-sm`;
+          pillEl.textContent = `AQI ${cpcb.aqi} · ${cpcb.label}`;
+
+          document.getElementById("live-pm25").textContent = safeNum(aCur.pm2_5, 1, " µg/m³");
+          document.getElementById("live-pm10").textContent = safeNum(aCur.pm10, 1, " µg/m³");
+          document.getElementById("live-no2").textContent = safeNum(aCur.nitrogen_dioxide, 1, " µg/m³");
+          document.getElementById("live-o3").textContent = safeNum(aCur.ozone, 1, " µg/m³");
+        } else {
+          document.getElementById("live-aqi-num").textContent = "N/A";
+          document.getElementById("live-aqi-note").textContent = "Air quality telemetry unavailable for this coordinate.";
+        }
+
+        // Official Weather Alerts (with Severity, Validity in IST & Source Attribution)
+        const alerts = [];
+        if (cur.weather_code >= 95) {
+          alerts.push({ title: "Thunderstorm & Lightning Warning", severity: "Orange · Alert", valid: "Valid: Next 6h (IST)", source: "IMD / NDMA SACHET Threshold", body: "Convective thunderstorm activity detected. Stay indoors and avoid open water or tall trees.", tone: "bg-saffron-soft text-on-saffron-soft" });
+        }
+        if (sumRain24 >= 15 || cur.precipitation >= 5) {
+          alerts.push({ title: "Heavy Rainfall Advisory", severity: "Orange · Alert", valid: "Valid: Next 24h (IST)", source: "IMD Rainfall Threshold", body: `Active/expected rainfall ${Math.max(cur.precipitation || 0, sumRain24).toFixed(1)} mm. Watch for localized waterlogging.`, tone: "bg-light-secondary-container text-light-on-secondary-container" });
+        }
+        if (hotVal >= 40) {
+          alerts.push({ title: "Heatwave Warning", severity: hotVal >= 45 ? "Red · Warning" : "Orange · Alert", valid: "Valid: 11:00–17:00 IST", source: "IMD Thermal Threshold", body: `Peak/feels-like temperature at ${hotVal.toFixed(1)}°C. Follow heat-action hydration precautions.`, tone: "bg-light-error-container text-light-on-error-container" });
+        }
+        if (cur.wind_speed_10m >= 30) {
+          alerts.push({ title: "High Wind / Squall Advisory", severity: "Yellow · Watch", valid: "Valid: Next 12h (IST)", source: "IMD Wind Threshold", body: `Sustained winds at ${cur.wind_speed_10m.toFixed(1)} km/h. Secure loose outdoor items.`, tone: "bg-aqi-moderate-container text-on-aqi-moderate-container" });
+        }
+        if (cur.visibility != null && cur.visibility < 2000) {
+          alerts.push({ title: "Low Visibility Fog Alert", severity: "Yellow · Watch", valid: "Valid: Early Morning IST", source: "IMD Visibility Threshold", body: `Visibility reduced to ${(cur.visibility / 1000).toFixed(1)} km. Drive with fog lights.`, tone: "bg-aqi-moderate-container text-on-aqi-moderate-container" });
+        }
+        if (cpcb && cpcb.aqi >= 201) {
+          alerts.push({ title: `CPCB Air Quality Alert (${cpcb.label})`, severity: cpcb.aqi >= 401 ? "Red · Severe" : "Orange · Poor", valid: "Valid: Current Hour IST", source: "CPCB NAQI", body: `NAQI is ${cpcb.aqi}. ${cpcb.note}`, tone: cpcb.pill });
+        }
+        if (alerts.length === 0) {
+          alerts.push({ title: "No Severe Weather Alerts", severity: "Green · Normal", valid: "Valid: Next 24h (IST)", source: "IMD / NDMA SACHET Thresholds", body: "Conditions are stable with no active IMD-threshold rain, thunderstorm, heatwave, or cyclone warnings.", tone: "bg-aqi-good-container text-on-aqi-good-container" });
+        }
+
+        document.getElementById("alert-level-badge").textContent = alerts[0].severity;
+        document.getElementById("alerts-container").innerHTML = alerts.map(al => `
+          <div class="rounded-md ${al.tone} p-lg flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <span class="font-headline text-title-md">${al.title}</span>
+              <span class="font-mono text-mono-sm opacity-90">${al.severity}</span>
+            </div>
+            <p class="font-body text-body-md">${al.body}</p>
+            <span class="font-mono text-mono-sm opacity-80 pt-xs">${al.valid} · ${al.source}</span>
+          </div>
+        `).join("");
+
+        // Hourly Forecast
+        const hTimes = hourly.time || [];
+        document.getElementById("live-hourly-track").innerHTML = hTimes.map((t, i) => {
+          const hhmm = t.split("T")[1] || t;
+          const info = wmoToInfo(hourly.weather_code ? hourly.weather_code[i] : 0);
+          const isNow = i === 0;
+          const prob = hourly.precipitation_probability ? hourly.precipitation_probability[i] : 0;
+          const mm = hourly.precipitation ? hourly.precipitation[i] : 0;
+          const temp = hourly.temperature_2m ? hourly.temperature_2m[i] : null;
+          return `
+            <div class="snap-start shrink-0 w-32 rounded-lg ${isNow ? "bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border-2 border-saffron" : "bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/40 dark:border-dark-outline-variant/40"} p-md flex flex-col items-center gap-xs text-center">
+              <span class="font-mono text-mono-sm tabular-nums">${hhmm} IST</span>
+              <span class="material-symbols-outlined text-headline-md ${isNow ? "text-saffron" : "text-light-secondary dark:text-dark-secondary"}" aria-hidden="true">${info.icon}</span>
+              <span class="font-headline text-title-md tabular-nums">${safeNum(temp, 1, "°C")}</span>
+              <span class="font-mono text-mono-sm tabular-nums">${prob ?? 0}% · ${safeNum(mm, 1, " mm")}</span>
+            </div>
+          `;
+        }).join("");
+
+        // Daily 7-Day Forecast
+        const dTimes = daily.time || [];
+        document.getElementById("live-daily-list").innerHTML = dTimes.map((dt, i) => {
+          const info = wmoToInfo(daily.weather_code ? daily.weather_code[i] : 0);
+          const dMax = daily.temperature_2m_max ? daily.temperature_2m_max[i] : null;
+          const dMin = daily.temperature_2m_min ? daily.temperature_2m_min[i] : null;
+          const dProb = daily.precipitation_probability_max ? daily.precipitation_probability_max[i] : 0;
+          const dMm = daily.precipitation_sum ? daily.precipitation_sum[i] : 0;
+          const dWind = daily.wind_speed_10m_max ? daily.wind_speed_10m_max[i] : null;
+          return `
+            <div class="py-md flex flex-wrap items-center justify-between gap-md">
+              <span class="w-28 font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface">${i === 0 ? "Today" : dt}</span>
+              <div class="flex items-center gap-sm w-36">
+                <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary" aria-hidden="true">${info.icon}</span>
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">${info.label}</span>
+              </div>
+              <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">${dProb ?? 0}% · ${safeNum(dMm, 1, " mm")}</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">${safeNum(dWind, 1, " km/h")}</span>
+              <span class="font-headline text-title-md text-light-primary dark:text-dark-primary tabular-nums">${safeNum(dMin, 1, "°")} / ${safeNum(dMax, 1, "°")}</span>
+            </div>
+          `;
+        }).join("");
+      }
+
+      // City shortcut chips
+      document.querySelectorAll(".city-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".city-chip").forEach(b => {
+            const active = b === btn;
+            b.setAttribute("aria-pressed", String(active));
+            b.className = active
+              ? "city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border border-light-primary dark:border-dark-primary font-body text-label-md shadow-sm transition-colors duration-state-change"
+              : "city-chip inline-flex items-center gap-xs px-lg py-sm rounded-full bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low border border-light-outline-variant/50 dark:border-dark-outline-variant/50 text-light-on-surface dark:text-dark-on-surface font-body text-label-md shadow-sm hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change";
+          });
+          loadWeatherForTarget({
+            name: btn.getAttribute("data-name"),
+            state: btn.getAttribute("data-state"),
+            lat: Number(btn.getAttribute("data-lat")),
+            lon: Number(btn.getAttribute("data-lon"))
+          }, true);
+        });
+      });
+
+      // Live Geocoding Search
+      const searchInput = document.getElementById("city-search-input");
+      const suggestions = document.getElementById("search-suggestions");
+      let searchTimer = null;
+
+      searchInput.addEventListener("input", (e) => {
+        clearTimeout(searchTimer);
+        const q = e.target.value.trim();
+        if (q.length < 2) {
+          suggestions.hidden = true;
+          suggestions.innerHTML = "";
+          return;
+        }
+        searchTimer = setTimeout(async () => {
+          try {
+            const res = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&language=en&format=json&countryCode=IN`);
+            if (!res.ok) throw new Error("Geocoding failed");
+            const data = await res.json();
+            const results = data.results || [];
+            if (results.length === 0) {
+              suggestions.hidden = false;
+              suggestions.innerHTML = `<li class="px-md py-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">No Indian city found for "${q}".</li>`;
+              return;
+            }
+            suggestions.hidden = false;
+            suggestions.innerHTML = results.map(r => `
+              <li role="option" data-lat="${r.latitude}" data-lon="${r.longitude}" data-name="${r.name}" data-state="${r.admin1 || "India"}" class="px-md py-sm rounded-sm hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high cursor-pointer flex items-center justify-between gap-md">
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">${r.name}${r.admin2 ? `, ${r.admin2}` : ""} · ${r.admin1 || "India"}</span>
+                <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">${r.latitude.toFixed(2)}°N, ${r.longitude.toFixed(2)}°E</span>
+              </li>
+            `).join("");
+            suggestions.querySelectorAll("[data-lat]").forEach(item => {
+              item.addEventListener("click", () => {
+                suggestions.hidden = true;
+                searchInput.value = item.getAttribute("data-name");
+                loadWeatherForTarget({
+                  name: item.getAttribute("data-name"),
+                  state: item.getAttribute("data-state"),
+                  lat: Number(item.getAttribute("data-lat")),
+                  lon: Number(item.getAttribute("data-lon"))
+                }, true);
+              });
+            });
+          } catch (err) {
+            suggestions.hidden = true;
+          }
+        }, 250);
+      });
+
+      document.getElementById("city-search-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const q = searchInput.value.trim();
+        if (!q) return;
+        try {
+          const res = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=1&language=en&format=json&countryCode=IN`);
+          if (!res.ok) throw new Error("Search unavailable");
+          const data = await res.json();
+          if (!data.results || data.results.length === 0) {
+            showError(`No Indian location found matching "${q}".`);
+            return;
+          }
+          const r = data.results[0];
+          suggestions.hidden = true;
+          loadWeatherForTarget({ name: r.name, state: r.admin1 || "India", lat: r.latitude, lon: r.longitude }, true);
+        } catch (err) {
+          showError("Unable to search Indian cities right now. Please check your connection.");
+        }
+      });
+
+      // Geolocation
+      document.getElementById("geo-btn").addEventListener("click", () => {
+        if (!("geolocation" in navigator)) {
+          showError("Geolocation is not supported by this browser.");
+          return;
+        }
+        setLoading(true, "Detecting your coordinates...");
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            loadWeatherForTarget({
+              name: "Your Current Location",
+              state: "India",
+              lat: pos.coords.latitude,
+              lon: pos.coords.longitude
+            });
+          },
+          () => {
+            setLoading(false);
+            showError("Location permission denied or unavailable. Please search or pick an Indian city.");
+          },
+          { timeout: 6000 }
+        );
+      });
+
+      document.getElementById("refresh-btn").addEventListener("click", () => loadWeatherForTarget(currentTarget));
+      document.getElementById("error-retry-btn").addEventListener("click", () => loadWeatherForTarget(currentTarget));
+
+      const mobileToggle = document.getElementById("mobile-nav-toggle");
+      const mobileDrawer = document.getElementById("mobile-nav-drawer");
+      mobileToggle.addEventListener("click", () => {
+        const isHidden = mobileDrawer.hidden;
+        mobileDrawer.hidden = !isHidden;
+        mobileToggle.setAttribute("aria-expanded", String(isHidden));
+      });
+
+      loadWeatherForTarget(currentTarget);
+    })();
+  </script>
+
+
+</body></html>
